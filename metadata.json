@@ -1,0 +1,6 @@
+{
+  "name": "Ball Battle Arena Online",
+  "description": "Play Ball Battle Arena online and on LAN with friends using real-time multiplayer rooms, fighter selection, live arena streaming, and spectators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

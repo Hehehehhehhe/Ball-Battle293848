@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #e5e7eb;
+    background-image:
+      linear-gradient(to right, #d1d5db 1px, transparent 1px),
+      linear-gradient(to bottom, #d1d5db 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: #0f172a;
+    overflow: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
